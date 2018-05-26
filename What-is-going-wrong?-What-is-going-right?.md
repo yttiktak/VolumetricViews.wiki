@@ -20,3 +20,8 @@ BUT ixr does not land at ix for a given id.xy.
 Would it be worth it to backsolve the flow, so I get ix,iy and then
   Result[id.xy] = _Views2darray.Load(int4(ix,iy,_slice,0)); 
 ??
+
+Or, well, it seems this is not a worry. Is not as at first thought. See
+https://github.com/slowmoVideo/slowmoVideo/blob/master/src/slowmoVideo/lib/interpolate_sV.cpp
+So to get pixel at id.xy, just add flow.xy to that, get the pixel from _Views2darray there.
+
