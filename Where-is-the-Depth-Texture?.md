@@ -38,3 +38,7 @@ But cginc has:
 
 
 #endif // UNITY_CG_INCLUDED
+
+
+Chris Flynn's Blog and Such is next lead, to using Shader global _CameraDepthTexture:
+https://chrismflynn.wordpress.com/2012/09/06/fun-with-shaders-and-the-depth-buffer/
