@@ -42,3 +42,7 @@ But cginc has:
 
 Chris Flynn's Blog and Such is next lead, to using Shader global _CameraDepthTexture:
 https://chrismflynn.wordpress.com/2012/09/06/fun-with-shaders-and-the-depth-buffer/
+
+And on th Forum:
+https://forum.unity.com/threads/how-to-access-rendered-depth-buffer-properly.158237/
+
